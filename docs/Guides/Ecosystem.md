@@ -172,6 +172,9 @@ section.
   A plugin to help with caching API responses using AWS DynamoDB.
 - [`@clerk/fastify`](https://github.com/clerk/javascript/tree/main/packages/fastify)
   Add authentication and user management to your Fastify application with Clerk.
+- [`@codewithagents/openapi-server`](https://github.com/codewithagents/openapi-zod-ts)
+  Generate a typed Fastify router and framework-agnostic service interface from an
+  OpenAPI 3.1 spec, with Zod v4 runtime validation.
 - [`@coobaha/typed-fastify`](https://github.com/Coobaha/typed-fastify) Strongly
   typed routes with a runtime validation using JSON schema generated from types.
 - [`@dnlup/fastify-doc`](https://github.com/dnlup/fastify-doc) A plugin for
